@@ -10,6 +10,7 @@ My personal notes, configs and experiments for doing software engineering with A
 | Folder | What it is |
 |---|---|
 | [`claude/`](claude/README.md) | Claude Code settings profiles for ephemeral, token-lean, hardened agents. Start with [`claude/README.md`](claude/README.md). |
+| [`sbx/`](sbx/README.md) | Docker sbx (Docker Sandboxes) config for ephemeral agent sandboxes. 📝 Planning only, no kit specs yet. |
 
 ## 📏 Conventions
 
