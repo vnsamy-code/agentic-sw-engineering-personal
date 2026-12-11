@@ -1,0 +1,5 @@
+# Local copy of Anthropic's docs; link to the official page instead of republishing it
+claude-settings-reference.md
+
+# Claude Code local project config, settings, and session data
+.claude/
