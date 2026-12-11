@@ -72,7 +72,11 @@ Not verified:
 - A few env var names (`CLAUDE_CODE_MAX_OUTPUT_TOKENS`, `DISABLE_NON_ESSENTIAL_MODEL_CALLS`, `DISABLE_BUG_COMMAND`, `DISABLE_FEEDBACK_COMMAND`) appear in the CLI binary, or on the docs' env-var page, rather than in the settings reference.
 - The `attribution` trailer on a real commit.
 
-Key names and behavior change between versions. Check the [official settings docs](https://code.claude.com/docs/en/settings) before relying on any of this.
+Key names and behavior change between versions. Check the [official settings reference](https://code.claude.com/docs/en/settings-reference) before relying on any of this.
+
+## Reference
+
+- [Claude Code settings reference](https://code.claude.com/docs/en/settings-reference): every settings key, env var and permission rule format used in these files.
 
 ## License
 
